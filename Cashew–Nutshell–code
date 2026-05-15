@@ -1,0 +1,26 @@
+# Cashew Nutshell Gasification for Green Hydrogen Production
+
+## Overview
+This repository contains code and analysis for evaluating the technical and economic feasibility of converting cashew nutshell waste into green hydrogen via gasification. The work supports sustainable energy solutions for agricultural regions in West Africa.
+
+## Purpose
+- Model gasification process efficiency using [Python/MATLAB/etc.]
+- Estimate hydrogen yield and cost per kg under different operating conditions
+- Assess CO2 reduction potential compared to conventional fuels
+
+## Contents
+- `data/`: Input data for biomass composition and gasification parameters
+- `scripts/`: Jupyter notebooks and Python scripts for simulation and analysis
+- `results/`: Key plots and summary tables
+- `docs/`: Methods summary and references
+
+## How to Run
+1. Clone the repo: `git clone https://github.com/[yourusername]/cashew-hydrogen-model`
+2. Install dependencies: `pip install -r requirements.txt`
+3. Open `notebooks/gasification_analysis.ipynb` and run cells sequentially
+
+## Status
+Work in progress. Part of research for the Wale Lab R2I Fellowship on renewable energy and sustainable systems.
+
+## Contact
+Theophilus Frimpong Adu – adu.frimpong@cctu.gh
